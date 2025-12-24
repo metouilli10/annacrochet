@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patterns Browsing Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eb8b47",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#211811",
+                        "text-main": "#181411",
+                        "text-secondary": "#887263",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-white antialiased selection:bg-primary/30">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-[#e6e2de] dark:border-[#3a2e26] bg-background-light/90 dark:bg-background-dark/90 px-6 py-4 backdrop-blur-md lg:px-20">
+<div class="flex items-center gap-4">
+<div class="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[24px]">gesture</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight text-text-main dark:text-white">Crochet &amp; Co.</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-8">
+<a class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">Patterns</a>
+<a class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">Yarn</a>
+<a class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">Kits</a>
+<a class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-300 dark:hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-text-main dark:text-white text-[20px]">search</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-text-main dark:text-white text-[20px]">shopping_bag</span>
+</button>
+<button class="flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-white shadow-sm hover:bg-primary/90 transition-colors">
+<span>Login</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex flex-col items-center px-4 py-10 lg:px-20">
+<div class="w-full max-w-[1200px]">
+<!-- Hero Text -->
+<div class="mb-12 text-center">
+<h1 class="text-4xl font-bold leading-tight tracking-tight text-text-main dark:text-white md:text-5xl lg:text-[56px] mb-4">
+                        Curated Patterns for the Modern Maker
+                    </h1>
+<p class="mx-auto max-w-2xl text-lg text-text-secondary dark:text-gray-400">
+                        Discover slow-fashion designs that celebrate texture and handmade warmth. From beginner scarves to heirloom blankets.
+                    </p>
+</div>
+<!-- Filters -->
+<div class="sticky top-[80px] z-40 mb-10 flex w-full justify-center bg-background-light/95 dark:bg-background-dark/95 py-4 backdrop-blur-sm">
+<div class="flex flex-wrap items-center justify-center gap-3">
+<button class="group flex h-9 items-center justify-center rounded-full bg-primary px-6 transition-transform active:scale-95">
+<span class="text-sm font-medium text-white">All</span>
+</button>
+<button class="group flex h-9 items-center justify-center rounded-full border border-[#e6e2de] bg-white px-6 hover:border-primary/50 hover:bg-primary/5 dark:border-[#3a2e26] dark:bg-white/5 transition-colors active:scale-95">
+<span class="text-sm font-medium text-text-main dark:text-gray-300 group-hover:text-primary">New Arrivals</span>
+</button>
+<button class="group flex h-9 items-center justify-center rounded-full border border-[#e6e2de] bg-white px-6 hover:border-primary/50 hover:bg-primary/5 dark:border-[#3a2e26] dark:bg-white/5 transition-colors active:scale-95">
+<span class="text-sm font-medium text-text-main dark:text-gray-300 group-hover:text-primary">Beginner Friendly</span>
+</button>
+<button class="group flex h-9 items-center justify-center rounded-full border border-[#e6e2de] bg-white px-6 hover:border-primary/50 hover:bg-primary/5 dark:border-[#3a2e26] dark:bg-white/5 transition-colors active:scale-95">
+<span class="text-sm font-medium text-text-main dark:text-gray-300 group-hover:text-primary">Home Decor</span>
+</button>
+<button class="group flex h-9 items-center justify-center rounded-full border border-[#e6e2de] bg-white px-6 hover:border-primary/50 hover:bg-primary/5 dark:border-[#3a2e26] dark:bg-white/5 transition-colors active:scale-95">
+<span class="text-sm font-medium text-text-main dark:text-gray-300 group-hover:text-primary">Wearables</span>
+</button>
+<button class="group flex h-9 items-center justify-center rounded-full border border-[#e6e2de] bg-white px-6 hover:border-primary/50 hover:bg-primary/5 dark:border-[#3a2e26] dark:bg-white/5 transition-colors active:scale-95">
+<span class="text-sm font-medium text-text-main dark:text-gray-300 group-hover:text-primary">Seasonal</span>
+</button>
+</div>
+</div>
+<!-- Masonry Grid -->
+<div class="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+<!-- Item 1 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[3/4]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Detailed close up of cream crochet cardigan texture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVE3Aub-HWoVJjMLGh6B5NfUJV7ilbPkayRO4Ib6u7fwW479ARlfJTXZnHdNUv6T6kp6QOWG5d9C874TyNU1KiQh73P03sFvh9sbZ8fvroOGQUF6lPZtDkewOEl-haTU-GhmQZBWiTWlun0jgABMpY0Ekdxz5DjG0Bsv-gE44UW7fiRGa54tBlG9pc3Cl3clJjXcM9CphLcT7QD10iyeWaR6-DztN6YgIqyK80F24BlQwbrqSv9k-EExaBHf161WwO8MidWlgdb5w");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="rounded-lg bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wider text-text-main shadow-sm dark:bg-black/70 dark:text-white">Beginner</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Sunday Morning Cardigan</h3>
+<span class="text-lg font-medium text-primary">$6.00</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">PDF Download</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Folded chunky knit throw blanket in oatmeal color" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCGB63SSV6zDgNkp6owHb3dE3MhKq_vZNP7Q7QSQ0sEsYma8MQorXbIe7Zow4wnlouA5BXUGBVkWFJYjK8AgbEvaG5QW3pDOXLZUnz64UL1_nqwxPdGVcH_Mek1pbq6CQBxs_XW9NGeNvtWuFRMU-NmXW5hh-_Jmt-KRpH6m18QZjDhKtX7QjKGnbkSsKBuE6hiUWD2Dw9WTr4KArbt0CMlDrnAOTjMLTaKQp-JkEmGsrIH3gOGXi9OoQ1lZICxgXIf8-4YSBHPp6U");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Oatmeal Chunky Throw</h3>
+<span class="text-lg font-medium text-primary">$5.00</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">Instant Access</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[3/4]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Woman wearing white delicate lace shawl outdoors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZwTUwEa63x0d0laNvdTY3wUYwWdcxaaOkjMOww3lM-fEVWAq9lAPnSOaQe8eqH4KIC1CUhTWmjzelEexb6Gb5GXQh1pbPLJP3auwOwRCji0rv9pWpak-LkcB7Wapi_bhV3cEpt6wiV3h8xKcpF5d0_9RO_eyfJwZB-MIQQ_ETPrsMqAN9uFnkDpn-BjL1zcZ79oxZ061SEUMZ5rkNkAtdN72ZGrDJwn0tJHKVqpsqXCyvgsIzsb-mhbsboj8rJlgw8rdIMRC2h3k");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="rounded-lg bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wider text-text-main shadow-sm dark:bg-black/70 dark:text-white">Advanced</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Willow Lace Shawl</h3>
+<span class="text-lg font-medium text-primary">$7.50</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">PDF Download</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Stack of soft baby blankets in pastel colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhB2ljUqjrNDZR2e95WGrd1wm-GibDWXw9GpWbhTBZ1HPCEz3WqMajmW1zeJMLAltZW7cXd_LsRrbxWOeq19DomdZgjEBTt52FvVNxk5cJqrn_iNOcbWXq_hYheCC6zIlgR6CFdiS1XZuWp5n9hS6mUcAqIb3YhcaMhRRzB6oG60YmPHj90rjx50uayaLYW00ej8THw2x2oH-TdFfqLkCn4FtlmbwXYOHvKigHQ_KWq5_K97Gkqle2x9tWegGq2ADGnQ730CJigK0");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Heirloom Baby Blanket</h3>
+<span class="text-lg font-medium text-primary">$6.00</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">PDF Download</p>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[3/4]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Macrame plant hanger with terracotta pot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPWp_UpS2UnVltegD354E-1jE-uo4qhqaGZ9uDXB1v8jMH5aqfbSReyYfXUWdxu-8CtBLfGKSZHczL1mlt2x0-zkoDKn1ir3sZ7V6WQoITB11_BlyKsNnKscBuwkW_MC9huaXOTEP4-UUH_RQ4K3clIzpxPIfEXbWQbiQoWbenvbhTGZ0yth-bVxAQRp507YfFdkzFGsUqwbLBbwlnnY61Qu8wl-NP8qc3ZXAB0GxVfx6T0rjyXB1JOIQFWoPHHv7obQp70btdkdU");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="rounded-lg bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wider text-text-main shadow-sm dark:bg-black/70 dark:text-white">Home Decor</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Terracotta Plant Hanger</h3>
+<span class="text-lg font-medium text-primary">$4.00</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">Instant Access</p>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Person wearing a chunky knit beanie in winter" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbSVDVeB5fr1zujwb_9IED7IrZXmYwj4ESkVHFFPK6Nrbdr8MaM-tSA5Dvv89jOokoKN6YJ6FQaEhs1aMFqx8bMFuDcWocRhmeb51TFwBxegw6BKXYQkKv1xaWHcThT22N9evv90zfH85WpNF_imUpAFYmiYbS9Jtduk8zMFbx6vh7B4WDeoOJWyrMV0vVyyo4LFJuREjIMWnCyUJ6Pn7SXAj5qgp8m0twFeZgoKu30M3NA5sSen-ujnI30mjWr0THx4f7S7u9e8w");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Fireside Beanie</h3>
+<span class="text-lg font-medium text-primary">$4.50</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">PDF Download</p>
+</div>
+</div>
+<!-- Item 7 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[3/4]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Crochet market bag with vegetables inside" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5Rh4AUaRfLO7wj5sQR6TJfMHju0AwmiR37rX6uPccjtVoBLZYQvbRP7cQTN4EPT0wDMHdlLfOSeswH3_K_Oy-CwnZlVrFzQ-eU5EmO7w2qehurw-rqM70b5HzH8D5BYoXCGL4ertajDa8sgMTmFYcPbN-F1zZlLMmEmb49nIePw4hE3Zmy5J0QwN6DALX4SHdXSu3jS8QNr9YCjcwtZwoII11U987Cz7LQXgnbm1wAtllCzHoSbH9C4UBy_AAIfp7VcONNsnB3DI");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="rounded-lg bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wider text-text-main shadow-sm dark:bg-black/70 dark:text-white">Eco</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Farmer's Market Bag</h3>
+<span class="text-lg font-medium text-primary">$5.50</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">PDF Download</p>
+</div>
+</div>
+<!-- Item 8 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-gray-100 aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Cute crochet stuffed animal bear toy" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLyeFviue-qL6NXSVwy6u15c52KksKc6wp1lMDts77X6SvoYpli_vxX8KC2asOJmx9Sv9Cvm7JrDHcQpbNOrsbSPbyJ6jg3IuriWjO4QbsZdy1Mvpo8eeXXXwolZqe3gP5HDhwB0HUu7VOPOsycreCP3mHWS61VVokiG0gInaAkx0qZln5roXe16wYIo1_OLsdlvaMBnW5i_lHh--YZQF1wkYrrj5DG_qynzB0_Tq_TetfBtkxNhDmsIynh9hZ-7tZC_guYBEwcpE");'></div>
+<div class="absolute right-3 top-3 rounded-full bg-white/90 p-2 text-text-main shadow-sm opacity-0 group-hover:opacity-100 transition-opacity dark:bg-black/70 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div>
+<div class="flex items-start justify-between">
+<h3 class="text-lg font-bold text-text-main dark:text-white group-hover:text-primary transition-colors">Bernie The Bear</h3>
+<span class="text-lg font-medium text-primary">$8.00</span>
+</div>
+<p class="text-sm text-text-secondary dark:text-gray-400">Pattern + Video</p>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex flex-col items-center gap-6">
+<p class="text-sm text-text-secondary dark:text-gray-400">Showing 8 of 42 patterns</p>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-lg border border-[#e6e2de] text-text-main hover:bg-gray-50 dark:border-[#3a2e26] dark:text-white dark:hover:bg-white/5">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-lg bg-primary text-white font-bold shadow-sm">1</button>
+<button class="flex size-10 items-center justify-center rounded-lg border border-transparent text-text-main hover:bg-gray-100 dark:text-white dark:hover:bg-white/5">2</button>
+<button class="flex size-10 items-center justify-center rounded-lg border border-transparent text-text-main hover:bg-gray-100 dark:text-white dark:hover:bg-white/5">3</button>
+<span class="flex size-10 items-center justify-center text-text-secondary dark:text-gray-500">...</span>
+<button class="flex size-10 items-center justify-center rounded-lg border border-[#e6e2de] text-text-main hover:bg-gray-50 dark:border-[#3a2e26] dark:text-white dark:hover:bg-white/5">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto border-t border-[#e6e2de] bg-white py-12 dark:border-[#3a2e26] dark:bg-[#1a130e]">
+<div class="flex flex-col items-center justify-center gap-6 text-center">
+<div class="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[24px]">gesture</span>
+</div>
+<div class="flex gap-8">
+<a class="text-sm font-medium text-text-secondary hover:text-primary dark:text-gray-400 transition-colors" href="#">Instagram</a>
+<a class="text-sm font-medium text-text-secondary hover:text-primary dark:text-gray-400 transition-colors" href="#">Pinterest</a>
+<a class="text-sm font-medium text-text-secondary hover:text-primary dark:text-gray-400 transition-colors" href="#">Support</a>
+</div>
+<p class="text-sm text-text-secondary/60 dark:text-gray-600">© 2024 Crochet &amp; Co. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>

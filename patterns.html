@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>All Patterns - Anna Crochet</title>
+    <meta content="Browse our complete collection of crochet patterns for pets. From dog jumpers to cat toys, find the perfect pattern for your furry friend." name="description"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FB7185",
+                        secondary: "#F43F5E",
+                        accent: "#10B981",
+                        "background-light": "#FAFAF9",
+                        "background-dark": "#1C1917",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#292524",
+                        "text-main": "#44403C",
+                        "text-light": "#78716C",
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        sans: ["'Lato'", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        "xl": "1rem",
+                        "2xl": "1.5rem",
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        .font-display { font-family: 'Playfair Display', serif; }
+        .font-body { font-family: 'Lato', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-stone-300 font-body transition-colors duration-300">
+
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 bg-surface-light/90 dark:bg-surface-dark/90 backdrop-blur-md border-b border-stone-200 dark:border-stone-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <div class="flex-shrink-0 flex items-center gap-2">
+                <span class="material-icons-outlined text-primary text-3xl">favorite</span>
+                <span class="font-display font-bold text-2xl text-stone-800 dark:text-white tracking-tight">Anna Crochet</span>
+            </div>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a class="text-stone-600 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide" href="index.html">Home</a>
+                <a class="text-primary border-b-2 border-primary pb-1 dark:text-primary transition-colors text-sm font-medium uppercase tracking-wide" href="patterns.html">Patterns</a>
+                <a class="text-stone-600 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide" href="#">Collections</a>
+                <a class="text-stone-600 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide" href="#">About</a>
+                <a class="text-stone-600 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide" href="#">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button class="hidden sm:flex items-center justify-center h-10 w-10 rounded-full bg-stone-100 dark:bg-stone-700 text-stone-600 dark:text-stone-300 hover:bg-primary/10 hover:text-primary transition-colors">
+                    <span class="material-icons-outlined text-[20px]">search</span>
+                </button>
+                <button class="relative flex items-center gap-2 h-10 rounded-full bg-stone-800 dark:bg-white px-4 text-white dark:text-stone-800 hover:scale-105 transition-transform">
+                    <span class="material-icons-outlined text-[20px]">shopping_bag</span>
+                    <span class="text-sm font-bold">0</span>
+                </button>
+                <button class="md:hidden ml-2 text-stone-500 dark:text-stone-300">
+                    <span class="material-icons-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="flex flex-col items-center px-4 py-10 lg:px-20">
+    <div class="w-full max-w-7xl">
+        <!-- Page Header -->
+        <div class="mb-12 text-center">
+            <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-stone-900 dark:text-white mb-4">
+                Crochet Patterns for Pets
+            </h1>
+            <p class="mx-auto max-w-2xl text-lg text-stone-600 dark:text-stone-300 leading-relaxed">
+                Discover thoughtfully designed patterns for dogs, cats, and the pets you love. All written in UK crochet terms with clear instructions and instant PDF downloads.
+            </p>
+        </div>
+
+        <!-- Filters -->
+        <div class="sticky top-[80px] z-40 mb-10 flex w-full justify-center bg-background-light/95 dark:bg-background-dark/95 py-4 backdrop-blur-sm">
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <button class="flex h-9 items-center justify-center rounded-full bg-primary px-6 text-sm font-medium text-white transition-transform active:scale-95 shadow-sm">
+                    All Patterns
+                </button>
+                <button class="flex h-9 items-center justify-center rounded-full border border-stone-200 bg-white px-6 text-sm font-medium text-stone-600 hover:border-primary/50 hover:bg-primary/5 hover:text-primary dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 transition-colors active:scale-95">
+                    For Dogs
+                </button>
+                <button class="flex h-9 items-center justify-center rounded-full border border-stone-200 bg-white px-6 text-sm font-medium text-stone-600 hover:border-primary/50 hover:bg-primary/5 hover:text-primary dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 transition-colors active:scale-95">
+                    For Cats
+                </button>
+                <button class="flex h-9 items-center justify-center rounded-full border border-stone-200 bg-white px-6 text-sm font-medium text-stone-600 hover:border-primary/50 hover:bg-primary/5 hover:text-primary dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 transition-colors active:scale-95">
+                    Pet Toys
+                </button>
+                <button class="flex h-9 items-center justify-center rounded-full border border-stone-200 bg-white px-6 text-sm font-medium text-stone-600 hover:border-primary/50 hover:bg-primary/5 hover:text-primary dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 transition-colors active:scale-95">
+                    Blankets & Bedding
+                </button>
+                <button class="flex h-9 items-center justify-center rounded-full border border-stone-200 bg-white px-6 text-sm font-medium text-stone-600 hover:border-primary/50 hover:bg-primary/5 hover:text-primary dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 transition-colors active:scale-95">
+                    Beginner Friendly
+                </button>
+            </div>
+        </div>
+
+        <!-- Pattern Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 mb-16">
+
+            <!-- Pattern 1: Riley Unicorn Headband -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-riley-unicorn-headband.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Riley Unicorn Headband (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M25033.HL-4499_600x600.jpg?v=1755797666"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Riley Unicorn Headband (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Bring a touch of magic to your pup's style with the glow-in-the-dark unicorn horn</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 2: Juni Flower Cowl -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-juni-flower-cowl.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Juni Flower Cowl (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M25032.HL.DIG-4010_600x600.jpg?v=1755796998"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Juni Flower Cowl (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Delicate floral collar pattern for special occasions</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 3: Josie Beanie -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-josie-beanie.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Josie Beanie (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M25034.HL-4782_600x600.jpg?v=1755796084"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Josie Beanie (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Cute crochet beanie pattern for small dogs</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 4: Gizmo Stocking Hoodie Hat -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-gizmo-stocking-hoodie-hat.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Gizmo Stocking Hoodie Hat (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M25031.HL-4568_600x600.jpg?v=1755795715"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Gizmo Stocking Hoodie Hat (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Cozy hoodie hat with stocking design for pets</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 5: Lola Pom-Pom Beanie -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-lola-pom-pom-beanie.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Lola Pom-Pom Beanie (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M25030.HL-4203_600x600.jpg?v=1755795133"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Lola Pom-Pom Beanie (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Adorable beanie with pom-pom for playful pets</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 6: Freddie Tied Hood -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-freddie-tied-hood.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Freddie Tied Hood (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M25029.HL-4056_600x600.jpg?v=1755789420"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Freddie Tied Hood (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Stylish tied hood pattern for dogs</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 7: Pet Bed -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-pet-bed.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Pet Bed (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M24059.CVCL-4896_600x600.jpg?v=1721849207"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£6.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Beginner</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Pet Bed (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Treat your furry family to a little luxury with this fast-working pet bed</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 8: Pizza Pet Toy -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-pizza-pet-toy.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Pizza Pet Toy (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M24094.WE-2551_600x600.jpg?v=1732649553"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Pizza Pet Toy (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Grab a slice, or the whole pie! Make 8 slices of pupperoni pizza</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 9: Pretzel Pet Toy -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-pretzel-pet-toy.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Pretzel Pet Toy (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M24093.WE-2427_600x600.jpg?v=1741092079"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Pretzel Pet Toy (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Adorable twisted pretzel design pet toy</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 10: Wiener Pet Toy -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-wiener-pet-toy.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Wiener Pet Toy (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M24092.WE-2474_600x600.jpg?v=1741301389"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Wiener Pet Toy (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Hot dog shaped toy perfect for fetch and play</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 11: Good Dog Sweater -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-good-dog-sweater.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Good Dog Sweater (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/files/M24091.WE-2602_600x600.jpg?v=1741131884"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Good Dog Sweater (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Classic dog sweater pattern with "Good Dog" text</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 12: Pluto Dog Sweater -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-pluto-dog-sweater.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Pluto Dog Sweater (Crochet)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/M21106.BSAP-GF-3_600x600.jpg?v=1740613696"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Pluto Dog Sweater (Crochet)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">A crochet sweater pattern made with medium weight yarn</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 13: Vibrant Leopard Dog Sweater -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-vibrant-leopard-dog-sweater.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Vibrant Leopard Dog Sweater (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/M21105.BSAP_600x600.jpg?v=1740613625"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Vibrant Leopard Dog Sweater (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Bold leopard print design for stylish pups</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 14: Marley Dog Sweater V2 -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-marley-dog-sweater-v2.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Marley Dog Sweater (Crochet) - Version 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50184a_1_600x600.jpg?v=1740393997"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Marley Dog Sweater (Crochet) - Version 2</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Classic pullover design with ribbed collar</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 15: Asta Dog Sweater V2 -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-asta-dog-sweater-v2.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Asta Dog Sweater (Crochet) - Version 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50182a_1_600x600.jpg?v=1740393842"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Asta Dog Sweater (Crochet) - Version 2</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Textured sweater design for small to medium dogs</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 16: The Poet Dog Sweater V2 -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-poet-dog-sweater-v2.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="The Poet Dog Sweater (Crochet) - Version 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l32350a_1_600x600.jpg?v=1740744458"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.50</div>
+                        <div class="absolute top-2 left-2 bg-accent text-white text-xs font-bold px-2 py-1 rounded shadow">Intermediate</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">The Poet Dog Sweater (Crochet) - Version 2</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Elegant cable-inspired design for stylish pups</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 17: Finger Crochet Pet Bed -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-finger-crochet-pet-bed.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Finger Crochet Pet Bed" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l80042a_1_600x600.jpg?v=1588783343"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Beginner</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Finger Crochet Pet Bed</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">No-hook pet bed made with finger crochet technique</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 18: Hunter's Urban Dog Sweater -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-hunters-urban-dog-sweater.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Hunter's Urban Dog Sweater (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50188a_600x600.jpg?v=1738596255"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Hunter's Urban Dog Sweater (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Modern urban style sweater for city dogs</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 19: Clifford Dog Sweater -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-clifford-dog-sweater.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Clifford Dog Sweater (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50183a_600x600.jpg?v=1588781866"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Clifford Dog Sweater (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Classic dog sweater pattern in multiple sizes</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 20: Marley Dog Sweater V1 -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-marley-dog-sweater-v1.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Marley Dog Sweater (Crochet) - Version 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50184a_600x600.jpg?v=1738595846"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Marley Dog Sweater (Crochet) - Version 1</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Original version of the classic Marley design</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 21: Asta Dog Sweater V1 -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-asta-dog-sweater-v1.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Asta Dog Sweater (Crochet) - Version 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50182a_600x600.jpg?v=1738595290"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£4.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Asta Dog Sweater (Crochet) - Version 1</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Original Asta sweater design for small dogs</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 22: Prospect Park Pretzel Cat Toy -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-prospect-park-pretzel-cat-toy.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Prospect Park Pretzel Cat Toy (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50174a_600x600.jpg?v=1738916797"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£3.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Prospect Park Pretzel Cat Toy (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Twisted pretzel toy perfect for cats</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 23: Pretty Kitty Bed -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-pretty-kitty-bed.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Pretty Kitty Bed (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50152a_600x600.jpg?v=1738689423"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£6.00</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Pretty Kitty Bed (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Cozy bed pattern designed especially for cats</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+            <!-- Pattern 24: Cat Bed -->
+            <article class="group flex flex-col items-center text-center">
+                <a href="product-cat-bed.html" class="w-full">
+                    <div class="w-full aspect-[4/3] rounded-lg overflow-hidden shadow-soft mb-4 relative">
+                        <img alt="Cat Bed (Knit)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.lionbrand.com/cdn/shop/products/l50095a_600x600.jpg?v=1738918873"/>
+                        <div class="absolute top-2 right-2 bg-white dark:bg-stone-800 text-xs font-bold px-2 py-1 rounded shadow text-stone-600 dark:text-stone-300">£5.50</div>
+                        <div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow">Easy</div>
+                    </div>
+                    <h3 class="font-display italic text-xl text-stone-800 dark:text-stone-100 mb-1">Cat Bed (Knit)</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 mb-3 max-w-xs">Comfortable knitted bed for your feline friend</p>
+                    <span class="text-xs font-bold text-primary uppercase tracking-wide hover:underline decoration-2 underline-offset-4">View pattern details</span>
+                </a>
+            </article>
+
+        </div>
+
+        <!-- Load More Button -->
+        <div class="text-center mb-20">
+            <button class="bg-white dark:bg-stone-700 border border-stone-200 dark:border-stone-600 text-stone-600 dark:text-stone-200 px-8 py-3 rounded-full text-sm hover:bg-stone-50 dark:hover:bg-stone-600 transition-colors uppercase tracking-widest font-bold">
+                Show more patterns
+            </button>
+        </div>
+
+        <!-- Newsletter CTA -->
+        <section class="bg-rose-50 dark:bg-stone-800/50 py-16 px-8 rounded-2xl border border-stone-100 dark:border-stone-700 text-center">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="font-display text-3xl font-bold text-stone-800 dark:text-white mb-4">A little something for your inbox</h2>
+                <p class="text-stone-600 dark:text-stone-300 mb-8 leading-relaxed">
+                    Join the Anna Crochet newsletter and receive a free pattern. Sign up to receive occasional emails with new pattern releases, seasonal inspiration, and crochet tips. No spam, no sales pitches—just thoughtful updates when there's something worth sharing.
+                </p>
+                <form class="flex flex-col sm:flex-row gap-3 justify-center items-center max-w-md mx-auto">
+                    <input class="w-full sm:flex-1 px-4 py-3 rounded-full border border-stone-300 dark:border-stone-600 bg-white dark:bg-stone-700 text-stone-800 dark:text-white placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="your@email.com" type="email"/>
+                    <button class="w-full sm:w-auto bg-primary hover:bg-secondary text-white px-8 py-3 rounded-full text-sm font-bold shadow-md transition-colors" type="submit">
+                        Send me the free pattern
+                    </button>
+                </form>
+                <p class="text-xs text-stone-400 dark:text-stone-500 mt-4">Emails sent once or twice a month. Unsubscribe anytime. I'll never share your email address.</p>
+            </div>
+        </section>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-white dark:bg-stone-900 border-t border-stone-100 dark:border-stone-800 pt-16 pb-8 mt-20">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <!-- Quick Links -->
+        <div>
+            <h4 class="font-bold text-stone-800 dark:text-white text-sm mb-6">Quick Links</h4>
+            <ul class="space-y-3 text-xs text-stone-600 dark:text-stone-400">
+                <li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+                <li><a class="hover:text-primary transition-colors" href="patterns.html">All Patterns</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">Beginner Patterns</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">Collections</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">About</a></li>
+            </ul>
+        </div>
+
+        <!-- Help & Resources -->
+        <div>
+            <h4 class="font-bold text-stone-800 dark:text-white text-sm mb-6">Help & Resources</h4>
+            <ul class="space-y-3 text-xs text-stone-600 dark:text-stone-400">
+                <li><a class="hover:text-primary transition-colors" href="#">UK Crochet Terms Guide</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">Stitch Tutorials</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">FAQs</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">Contact & Support</a></li>
+            </ul>
+        </div>
+
+        <!-- Policies -->
+        <div>
+            <h4 class="font-bold text-stone-800 dark:text-white text-sm mb-6">Policies</h4>
+            <ul class="space-y-3 text-xs text-stone-600 dark:text-stone-400">
+                <li><a class="hover:text-primary transition-colors" href="#">Terms & Conditions</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                <li><a class="hover:text-primary transition-colors" href="#">Refund Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Get in Touch -->
+        <div>
+            <h4 class="font-bold text-stone-800 dark:text-white text-sm mb-6">Get in Touch</h4>
+            <p class="text-xs text-stone-600 dark:text-stone-400 mb-6">hello@annacrochet.com</p>
+            <div class="inline-flex flex-col items-center justify-center w-24 h-24 rounded-full border-2 border-dashed border-primary p-2 text-center rotate-3 hover:rotate-0 transition-transform cursor-pointer">
+                <span class="text-[10px] uppercase text-primary font-bold tracking-wider">Handmade</span>
+                <span class="text-2xl font-display font-bold text-primary">with</span>
+                <span class="text-[10px] uppercase text-primary font-bold tracking-wider">Love</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="border-t border-stone-100 dark:border-stone-800 pt-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-4">
+        <p class="text-[10px] text-stone-400 dark:text-stone-500 mb-4 md:mb-0">© 2025 Anna Crochet. All rights reserved. Made with love & yarn.</p>
+        <div class="flex space-x-4">
+            <a class="text-stone-400 hover:text-secondary dark:hover:text-white transition-colors" href="#"><i class="material-icons-outlined text-sm">favorite</i></a>
+            <a class="text-stone-400 hover:text-blue-500 dark:hover:text-white transition-colors" href="#"><i class="material-icons-outlined text-sm">facebook</i></a>
+            <a class="text-stone-400 hover:text-pink-600 dark:hover:text-white transition-colors" href="#"><i class="material-icons-outlined text-sm">camera_alt</i></a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
